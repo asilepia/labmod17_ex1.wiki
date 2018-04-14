@@ -1,0 +1,5 @@
+1. Per modellare il mestolo ho iniziato dal cucchiao. Ho creato una sfera e ho utilizzato il comando emisphere per ottenere la forma desiderata.![](https://github.com/asilepia/labmod17_ex1/blob/master/img/tutorial/1.JPG)
+
+2. Ho poi eliminato la parte superiore per avere un oggetto cavo. Ho utilizzato il comando shell per dare spessore al cucchiaio, e ho modificato il bordo e la forma in modalità edges.![](https://github.com/asilepia/labmod17_ex1/blob/master/img/tutorial/3.JPG)![](https://github.com/asilepia/labmod17_ex1/blob/master/img/tutorial/2.JPG)
+
+3. Dopo aver creato il cucchiaio, sono passata al manico: ho creato un plane e l'ho modellato sia in modalità edges che vertex che polygon. Infine ho usato anche per il manico il comando shell per dare spessore.![](https://github.com/asilepia/labmod17_ex1/blob/master/img/tutorial/4.JPG)![](https://github.com/asilepia/labmod17_ex1/blob/master/img/tutorial/5.JPG)![](https://github.com/asilepia/labmod17_ex1/blob/master/render/848167.png)
